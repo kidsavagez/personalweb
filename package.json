@@ -1,0 +1,11 @@
+{
+  "name": "creator-portfolio-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/portfolio",
+    "build": "npm run build --workspace=apps/portfolio"
+  }
+}
