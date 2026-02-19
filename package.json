@@ -5,7 +5,7 @@
     "apps/*"
   ],
   "scripts": {
-    "dev": "npm run dev --workspace=apps/portfolio",
-    "build": "npm run build --workspace=apps/portfolio"
+    "dev": "vite",
+    "build": "npx vite build"
   }
 }
