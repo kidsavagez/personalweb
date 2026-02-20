@@ -34,7 +34,7 @@ export default function Hero() {
                     </div>
                 </div>
 
-                <div className="lg:col-span-7 relative h-[400px] lg:h-[600px] w-[80%]">
+                <div className="lg:col-span-7 relative h-[400px] lg:h-[600px] w-full lg:w-[80%]">
                     <div className="absolute inset-0 z-0">
                         <div className="relative w-full h-full">
                             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-primary/20 blur-[80px] rounded-full"></div>
@@ -53,7 +53,7 @@ export default function Hero() {
                                 ></iframe>
                             </div>
 
-                            <div className="absolute bottom-12 left-0 w-[280px] glass-card p-5 rounded-2xl z-20 animate-[float_6s_ease-in-out_infinite]">
+                            <div className="absolute bottom-4 md:bottom-12 left-0 w-[280px] glass-card p-5 rounded-2xl z-20 animate-[float_6s_ease-in-out_infinite] scale-90 md:scale-100 origin-bottom-left">
                                 <div className="flex items-center gap-4 mb-4">
                                     <img
                                         alt="Creator Profile"
@@ -74,7 +74,7 @@ export default function Hero() {
                                 </div>
                             </div>
 
-                            <div className="absolute top-24 left-10 md:left-8 glass-card p-4 rounded-2xl z-10 rotate-[4deg]">
+                            <div className="absolute top-20 md:top-24 left-4 md:left-8 glass-card p-4 rounded-2xl z-10 rotate-[4deg] scale-90 md:scale-100 origin-top-left">
                                 <div className="flex items-center gap-3">
                                     <div className="p-2 bg-blue-100 dark:bg-blue-900/30 rounded-lg text-primary">
                                         <span className="material-symbols-outlined">trending_up</span>
